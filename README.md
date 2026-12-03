@@ -1,13 +1,13 @@
 # Travel Agent Lab
 
-**▶ Live app: [ai-travel-agent.streamlit.app](https://ai-travel-agent.streamlit.app/)**
+**▶ Live app: [ai-travel-agent-lab.streamlit.app](https://ai-travel-agent-lab.streamlit.app/)**
 
 A multi-agent travel planner built with LangChain and LangGraph. Tell it where you want to go: agents research real flights, hotels and sights, plain code checks the budget and verifies every price, and you choose the options and approve each booking. Every step is visible, and the Agent Lab explains how each piece was built.
 
 **Part of a three-app series**, all with the same look and layout:
 [AI Model Evolution Explorer](https://ai-model-explorer.streamlit.app/) ·
 [AI History Research Assistant](https://ai-history-rag.streamlit.app/) (RAG) ·
-[Travel Agent Lab](https://ai-travel-agent.streamlit.app/) (multi-agent)
+[Travel Agent Lab](https://ai-travel-agent-lab.streamlit.app/) (multi-agent)
 
 ## Screenshots
 
